@@ -1,0 +1,11 @@
+{
+  "$comment": "What a Pin title must promise. Judged against the saver's search phrase, not against cleverness.",
+  "rules": [
+    "Front-load the phrase a saver types; the first words carry search and scanning.",
+    "Specificity is the hook: a number you own, a size, a constraint, a material.",
+    "State the payoff. Withholding it is clickbait and fails validation.",
+    "One topic per title. Three searches chased is none matched.",
+    "Read it at thumbnail size next to the image; if it needs the description to make sense, rewrite it."
+  ],
+  "families_file": "shared/knowledge/hooks.json"
+}

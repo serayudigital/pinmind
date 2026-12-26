@@ -1,0 +1,47 @@
+{
+  "$comment": "Profile and board rubric. Judged by reading, marked REVIEWED, never presented as measured.",
+  "profile": [
+    {
+      "check": "name-searchable",
+      "basis": "Display name carries the niche words a saver searches, not only a brand name."
+    },
+    {
+      "check": "bio-promise",
+      "basis": "Bio states who the Pins help and what to save, in one breath."
+    },
+    {
+      "check": "claimed-website",
+      "basis": "Website claimed so Pins from the domain connect to the profile."
+    },
+    {
+      "check": "cover-boards",
+      "basis": "Featured boards are the strongest shelves, not the newest experiments."
+    },
+    {
+      "check": "pinned-promise",
+      "basis": "The first boards a visitor sees match the bio promise."
+    }
+  ],
+  "boards": [
+    {
+      "check": "board-title-keyword",
+      "basis": "Board title uses the saver's phrase, not a cute private name."
+    },
+    {
+      "check": "board-description",
+      "basis": "Description says who the board helps and what is inside, in sentences."
+    },
+    {
+      "check": "section-structure",
+      "basis": "Sections split by the saver's sub-projects, not by upload date."
+    },
+    {
+      "check": "shelf-coherence",
+      "basis": "Every Pin on the board belongs to the same planning project."
+    },
+    {
+      "check": "freshness",
+      "basis": "Boards that matter get fresh Pins; dead boards are archived or merged."
+    }
+  ]
+}

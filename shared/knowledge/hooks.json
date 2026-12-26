@@ -1,0 +1,65 @@
+{
+  "$comment": "Title families for Pins. Shapes, not scripts: fill with the saver's search phrase and a number or constraint you own.",
+  "families": [
+    {
+      "name": "numbered-list",
+      "shape": "{n} {things} for {constraint}",
+      "when": "The destination really contains a list of that size.",
+      "trap": "Inventing the number before the list exists."
+    },
+    {
+      "name": "how-to",
+      "shape": "How to {outcome} in a {constraint} {place}",
+      "when": "The click teaches a method step by step.",
+      "trap": "Promising a method the page only gestures at."
+    },
+    {
+      "name": "ideas-for",
+      "shape": "{style} {object} ideas for {room or occasion}",
+      "when": "Inspiration Pins where the image is the value.",
+      "trap": "So broad it matches every search and satisfies none."
+    },
+    {
+      "name": "checklist",
+      "shape": "The {project} checklist: {n} things to decide first",
+      "when": "Planning content savers keep for later.",
+      "trap": "A checklist with nothing checkable in it."
+    },
+    {
+      "name": "before-after",
+      "shape": "Before and after: {space} with {one change}",
+      "when": "You own both photos and the change is honest.",
+      "trap": "Different light, different room, same claim."
+    },
+    {
+      "name": "mistakes",
+      "shape": "{n} {topic} mistakes that cost {consequence}",
+      "when": "Experience-led advice with real examples.",
+      "trap": "Fear without the fix on the destination page."
+    },
+    {
+      "name": "small-space",
+      "shape": "Small {place}, big {outcome}: {specific idea}",
+      "when": "Constraint-led niches: rentals, budgets, tiny rooms.",
+      "trap": "Ideas that quietly assume a big budget."
+    },
+    {
+      "name": "seasonal",
+      "shape": "{season or holiday} {object} ideas to start {lead time} early",
+      "when": "Seasonal planning Pins published ahead of search interest.",
+      "trap": "Publishing when the season is already peaking."
+    },
+    {
+      "name": "template",
+      "shape": "Free {template} for {project} (printable)",
+      "when": "A real downloadable exists at the destination.",
+      "trap": "Free that is not free once clicked."
+    },
+    {
+      "name": "comparison",
+      "shape": "{option A} vs {option B} for {use case}",
+      "when": "Deciding readers comparing materials, tools, layouts.",
+      "trap": "A verdict with no criteria behind it."
+    }
+  ]
+}

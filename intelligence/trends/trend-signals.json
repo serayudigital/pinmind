@@ -1,0 +1,25 @@
+{
+  "$comment": "Trend and seasonal signals from data the user collects: Pinterest Trends lookups, their own analytics, their calendar.",
+  "signals": [
+    {
+      "name": "seasonal-lead",
+      "basis": "Search interest for seasonal topics rises weeks before the season; plan backwards from the user's own Trends checks."
+    },
+    {
+      "name": "evergreen-core",
+      "basis": "Topics savers plan all year carry the account between seasons."
+    },
+    {
+      "name": "rising-phrase",
+      "basis": "A phrase growing in the user's collected data, checked against pillar fit before joining."
+    },
+    {
+      "name": "crowding",
+      "basis": "How many strong Pins already answer the phrase, judged from what the user collected by hand."
+    },
+    {
+      "name": "fresh-angle",
+      "basis": "A new image, constraint or audience for a proven topic beats a copy of a proven Pin."
+    }
+  ]
+}

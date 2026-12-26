@@ -1,0 +1,209 @@
+{
+  "$comment": "Component weights for the seven PinMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of saves, clicks or distribution.",
+  "version": "1.0.0",
+  "scores": {
+    "visual": {
+      "label": "Visual Score",
+      "weight": 0.2,
+      "components": {
+        "stop_power": {
+          "label": "STOP POWER",
+          "weight": 0.35,
+          "basis": "One clear subject that stops a thumb in a busy feed."
+        },
+        "clarity": {
+          "label": "CLARITY",
+          "weight": 0.25,
+          "basis": "Readable at thumbnail size: object, words and number all legible."
+        },
+        "text_overlay": {
+          "label": "TEXT OVERLAY",
+          "weight": 0.2,
+          "basis": "Overlay repeats the promise in few words, or is absent on purpose."
+        },
+        "format": {
+          "label": "FORMAT",
+          "weight": 0.2,
+          "basis": "Vertical format suited to the feed, rights to the image confirmed."
+        }
+      },
+      "ceiling_rule": "An image you do not have rights to fails validation, however strong it looks."
+    },
+    "search": {
+      "label": "Search Score",
+      "weight": 0.2,
+      "components": {
+        "keyword_title": {
+          "label": "KEYWORD TITLE",
+          "weight": 0.35,
+          "basis": "The saver's search phrase is in the title, front-loaded."
+        },
+        "keyword_desc": {
+          "label": "KEYWORD DESCRIPTION",
+          "weight": 0.25,
+          "basis": "Supporting phrases sit inside natural description sentences."
+        },
+        "specificity": {
+          "label": "SPECIFICITY",
+          "weight": 0.25,
+          "basis": "A constraint, size, material or number the user owns."
+        },
+        "board_fit": {
+          "label": "BOARD FIT",
+          "weight": 0.15,
+          "basis": "The board title carries the same topic words as the Pin."
+        }
+      },
+      "ceiling_rule": "Keyword stuffing caps search at 40. Sentences first, phrases inside them."
+    },
+    "save": {
+      "label": "Save Score",
+      "weight": 0.18,
+      "components": {
+        "usefulness": {
+          "label": "USEFULNESS",
+          "weight": 0.35,
+          "basis": "Worth keeping for a plan: a list, a method, a reference."
+        },
+        "completeness": {
+          "label": "COMPLETENESS",
+          "weight": 0.25,
+          "basis": "Enough shown to judge, enough promised to click or keep."
+        },
+        "future_self": {
+          "label": "FUTURE SELF",
+          "weight": 0.25,
+          "basis": "Written for the planner the saver will be in weeks, not today."
+        },
+        "list_value": {
+          "label": "LIST VALUE",
+          "weight": 0.15,
+          "basis": "Checklist, steps, measurements or ideas that survive saving."
+        }
+      },
+      "ceiling_rule": "A Pin with nothing to keep - no list, method or reference - caps save at 45."
+    },
+    "click": {
+      "label": "Click Score",
+      "weight": 0.14,
+      "components": {
+        "promise": {
+          "label": "PROMISE",
+          "weight": 0.35,
+          "basis": "The title states what the click gives, plainly."
+        },
+        "honest_gap": {
+          "label": "HONEST GAP",
+          "weight": 0.25,
+          "basis": "Curiosity from specificity, never from withholding the point."
+        },
+        "destination_match": {
+          "label": "DESTINATION MATCH",
+          "weight": 0.25,
+          "basis": "The landing page keeps the Pin's promise above the fold."
+        },
+        "cta": {
+          "label": "CTA",
+          "weight": 0.15,
+          "basis": "One clear next step matched to the job, or none on purpose."
+        }
+      },
+      "ceiling_rule": "Clickbait caps click at 20 and fails validation. The promise is a contract."
+    },
+    "evergreen": {
+      "label": "Evergreen Score",
+      "weight": 0.1,
+      "components": {
+        "timeless": {
+          "label": "TIMELESS",
+          "weight": 0.35,
+          "basis": "Useful next year, not only this week."
+        },
+        "seasonal_timing": {
+          "label": "SEASONAL TIMING",
+          "weight": 0.25,
+          "basis": "Seasonal Pins published ahead of search interest, with lead time."
+        },
+        "freshness": {
+          "label": "FRESHNESS",
+          "weight": 0.2,
+          "basis": "A fresh angle or image, not a re-upload of the same Pin."
+        },
+        "depth": {
+          "label": "DEPTH",
+          "weight": 0.2,
+          "basis": "The destination goes deep enough to be saved and revisited."
+        }
+      },
+      "ceiling_rule": "A dated trend with no evergreen core caps evergreen at 40."
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.08,
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.35,
+          "basis": "Sounds like the person in voice.md, at title length."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.25,
+          "basis": "Same shelf, same standards as the account's other boards."
+        },
+        "recognizability": {
+          "label": "RECOGNIZABLE",
+          "weight": 0.2,
+          "basis": "A saver could name the account from the Pin alone."
+        },
+        "trust": {
+          "label": "TRUST",
+          "weight": 0.2,
+          "basis": "Disclosure where needed, claims provable, image rights clean."
+        }
+      },
+      "ceiling_rule": "Undisclosed affiliate or sponsored content fails validation."
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.1,
+      "components": {
+        "offer_clarity": {
+          "label": "OFFER CLARITY",
+          "weight": 0.35,
+          "basis": "What is offered, for whom, at what honest price or effort."
+        },
+        "intent": {
+          "label": "INTENT",
+          "weight": 0.25,
+          "basis": "Written for a deciding saver: proof, fit, who it is not for."
+        },
+        "path": {
+          "label": "PATH",
+          "weight": 0.2,
+          "basis": "One click to the exact page, no detours or dead ends."
+        },
+        "restraint": {
+          "label": "RESTRAINT",
+          "weight": 0.2,
+          "basis": "Value first; the Pin helps even if nobody buys."
+        }
+      },
+      "ceiling_rule": "A withheld answer behind a paywall surprise caps conversion at 25."
+    }
+  },
+  "verdicts": {
+    "STRONG": {
+      "min": 80
+    },
+    "SOLID": {
+      "min": 65
+    },
+    "WORKABLE": {
+      "min": 50
+    },
+    "WEAK": {
+      "min": 0
+    }
+  }
+}

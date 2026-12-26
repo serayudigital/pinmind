@@ -1,0 +1,11 @@
+{
+  "$comment": "Where the searchable words go: title, description, board title, board description, profile name, alt text.",
+  "rules": [
+    "Primary phrase in the title, front-loaded, in the saver's words.",
+    "Supporting phrases inside natural description sentences, never as a list.",
+    "Board titles are searchable: name shelves with topic phrases, not private jokes.",
+    "Profile display name carries niche words beside the brand name.",
+    "Alt text describes the image for accessibility; it is not a keyword slot.",
+    "Stuffing is a quality failure: repetition beyond natural use caps the search score."
+  ]
+}

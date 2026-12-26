@@ -1,0 +1,30 @@
+{
+  "$comment": "How to read your own Pinterest numbers. Rates over totals, your rows against each other, small samples named as small.",
+  "metrics": [
+    {
+      "name": "save-rate",
+      "formula": "saves / impressions * 1000",
+      "reads": "How keepable the Pin is for planners."
+    },
+    {
+      "name": "outbound-rate",
+      "formula": "outbound_clicks / impressions * 1000",
+      "reads": "How well the promise earns the click."
+    },
+    {
+      "name": "pin-click-rate",
+      "formula": "pin_clicks / impressions * 1000",
+      "reads": "Close-up interest before the decision to save or leave."
+    },
+    {
+      "name": "board-median",
+      "formula": "median save-rate per board",
+      "reads": "Which shelves earn keeping, robust to one outlier Pin."
+    }
+  ],
+  "rules": [
+    "Compare Pins of similar age; evergreen Pins accumulate.",
+    "Under a few hundred impressions, call it a hint, not a result.",
+    "No benchmark is built in, because none is published for your niche."
+  ]
+}

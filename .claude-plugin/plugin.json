@@ -1,0 +1,24 @@
+{
+  "name": "pinmind",
+  "description": "Pinterest intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for visual stop power, search keywords, saves and outbound clicks, board architecture, seasonal planning, and a quality control pipeline that runs before anything ships.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/pinmind",
+  "repository": "https://github.com/serayudigital/pinmind",
+  "license": "MIT",
+  "keywords": [
+    "pinterest",
+    "pins",
+    "boards",
+    "visual-search",
+    "seo",
+    "content",
+    "scoring",
+    "brand",
+    "social",
+    "evergreen"
+  ]
+}
